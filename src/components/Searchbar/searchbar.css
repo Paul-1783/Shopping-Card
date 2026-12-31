@@ -2,20 +2,25 @@ img {
     margin: 0 auto
 }
 
-.search-header {
+.searchHeader {
     margin: 5rem auto;
+    background-color: var(--social-bg);
+    width: 90%;
+    border-radius: 15px;
+    border: 1px solid var(--border)
 }
 
-.input-panel {
+.inputPanel {
     display: flex;
     align-items: center;
     justify-content: space-evenly;
     gap: 1rem;
     flex-wrap: wrap;
+    padding: 1rem;
 }
 
-.input-panel input,
-.input-panel select {
+.inputPanel input,
+.inputPanel select {
     height: 5dvh;
     color: var(--text);
     font-weight: 700;
@@ -23,7 +28,7 @@ img {
     cursor: pointer;
 }
 
-.input-panel input::placeholder {
+.inputPanel input::placeholder {
     color: var(--text);
 }
 
@@ -40,7 +45,8 @@ img {
         width: 100dvw;
     }
 
-    .search-header {
+    .searchHeader {
+        width: 90%;
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -51,12 +57,14 @@ img {
         align-self: flex-start;
     }
 
-    .input-panel {
+    .inputPanel {
+        display: flex;
         flex-direction: column;
+        width: 90%;
         align-items: center;
-        width: 50%;
-        margin: 0 auto 0 0;
+        margin: 1rem auto;
         justify-content: space-evenly;
         height: fit-content;
+        gap: 1rem;
     }
 }

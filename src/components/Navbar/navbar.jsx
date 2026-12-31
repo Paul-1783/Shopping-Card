@@ -1,20 +1,20 @@
 import { Link } from "react-router";
-import "./navbar.css"
+import styles from "./navbar.module.css"
 
 export function Navbar({currentOrder}) {
-    return <div className="navbar">
+    return <div className={styles.navbar}>
                 <h1>PAWNSHOP</h1>
-                <div className="nav-links">
-                    <Link className="nav-btn" to="/">HOME</Link>
+                <div className={styles.navLinks}>
+                    <Link className={styles.navBtn} to="/">HOME</Link>
                     <br/>
-                    <Link className="nav-btn" to="/shop">SHOP</Link>
+                    <Link className={styles.navBtn} to="/shop">SHOP</Link>
                     <br/>
-                    <Link className="nav-btn" to="/cart">CHECKOUT</Link>
+                    <Link className={styles.navBtn} to="/cart">CHECKOUT</Link>
                     <br/>
-                    <Link className="nav-btn" to="/about">ABOUT</Link>
+                    <Link className={styles.navBtn} to="/about">ABOUT</Link>
                 </div>
-                <div className="cart-section">
-                    <img src="./public/assets/shopping-cart.jpg" alt="icon of a shopping cart" id="cart-img" />
+                <div className={styles.cartSection}>
+                    <img src="./public/assets/shopping-cart.jpg" alt="icon of a shopping cart" id={styles.cartImg} />
                     <span>{currentOrder ? 
                         currentOrder.reduce((acc, entry) => acc + entry.amount, 0) : 0}
                     </span>   

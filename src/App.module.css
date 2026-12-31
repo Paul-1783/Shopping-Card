@@ -21,6 +21,8 @@ h1, h2, h3 {
   display: flex;
   align-items: center;
   justify-content: center;
+  cursor: pointer;
+  min-width: 50px;
 }
 
 select {

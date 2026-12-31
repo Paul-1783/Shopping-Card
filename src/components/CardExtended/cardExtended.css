@@ -1,4 +1,4 @@
-.backpack-details > img {
+.backpack-details>img {
     max-height: unset;
 }
 
@@ -11,7 +11,8 @@
     align-items: center;
 }
 
-.card-extended > div {
+.card-extended>div {
+    background-color: var(--social-bg);
     border-radius: 5%;
     border: 2px solid var(--border);
     padding: 5%;
@@ -21,7 +22,7 @@
     margin: 3rem auto;
 }
 
-.backpack-details{
+.backpack-details {
     display: flex;
     align-items: flex-start;
     gap: 4rem;
@@ -52,8 +53,12 @@
     justify-content: center;
 }
 
-.amount-section input, .amount-section button {
+.amount-section input,
+.amount-section button {
     margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .amount-section input {

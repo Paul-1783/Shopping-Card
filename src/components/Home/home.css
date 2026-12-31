@@ -19,7 +19,13 @@ h1, h2 {
 .home-container p {
     padding: 1rem;
     min-height: 140px;
-    margin: 4rem auto ;
+    margin: 0 auto ;
+    background-color: var(--social-bg);
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .home-container button {
