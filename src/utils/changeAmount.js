@@ -1,7 +1,6 @@
  
 export function changeAmount(operator, details, IndexOrderToChange, currentOrder, setCurrentOrder) {
     
-            console.log("IndexOrderToChange     ", IndexOrderToChange)
             if (IndexOrderToChange === -1 && operator === "+") {
                 setCurrentOrder(
                     [...currentOrder, { id: details.id, price: details.price, title: details.title, img: details.img, amount: 1 }]
@@ -21,7 +20,6 @@ export function changeAmount(operator, details, IndexOrderToChange, currentOrder
             }
             else if (currentOrder[IndexOrderToChange].amount === 0) {
                     let copyOfCurrentOrder = currentOrder.slice()
-                    console.log("HIER        splice:  ", copyOfCurrentOrder.splice(IndexOrderToChange, 1));
                     setCurrentOrder(copyOfCurrentOrder);
                     
                     IndexOrderToChange = -1;

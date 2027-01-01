@@ -3,11 +3,8 @@ import "./cart.css"
 
 export function Cart({ currentOrder, setCurrentOrder }) {
 
-    console.log("currentOrder   ", currentOrder)
-
     const totalPrice = currentOrder.reduce((accumulator, currentValue) => accumulator + (currentValue.amount * currentValue.price), 0)
 
-    console.log("totalPrice ",totalPrice)
     return (
         <section className="cartSection">
             <h1>YOUR CART</h1>
