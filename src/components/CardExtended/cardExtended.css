@@ -18,8 +18,14 @@
     padding: 5%;
 }
 
-.card-extended a {
+.card-extended>a {
     margin: 3rem auto;
+    background-color: var(--social-bg);
+    border-radius: 15px;
+    padding: 1rem;
+    color: var(--text);
+    text-decoration: none;
+    border: 1px solid var(--border)
 }
 
 .backpack-details {
