@@ -48,9 +48,14 @@
     justify-content: space-evenly;
     gap: 1rem;
     margin: 0;
+    border: none;
 }
 
-.askSpecialist > *, .orderSpecs, .linkContainer, .credits {
+.askSpecialist>* {
+    border: 1px solid var(--border)
+}
+
+.askSpecialist>*, .orderSpecs, .linkContainer, .credits {
     background-color: var(--bg);
     padding: 1rem;
     border-radius: 15px;
@@ -71,7 +76,6 @@
     grid-template-columns: repeat(3, minmax(10dvw, 20dvw)) 1fr;
     margin: 0;
 }
-
 
 .orderSpecs img {
     margin: 0;

@@ -18,7 +18,7 @@ export function Cart({ currentOrder, setCurrentOrder }) {
                 </CheckoutCard>
             })}</div>
             <div className="checkout-finalize-container">
-               <div className="final-price">TOTAL PRICE: {totalPrice}  €</div>
+               <div className="finalPrice">TOTAL PRICE: {totalPrice}  €</div>
                 <button type="button" className="checkout-btn">CHECKOUT</button>
             </div>
         </section>

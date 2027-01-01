@@ -1,0 +1,7 @@
+.notFoundSection {
+    flex-grow: 1;
+}
+
+.notFoundSection p {
+    text-align: center;
+}

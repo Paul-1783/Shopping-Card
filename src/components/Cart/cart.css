@@ -1,7 +1,10 @@
 .cartSection {
-    min-height: 41dvh;
     flex-grow: 1;
     padding: 2rem;
+}
+
+.cartSection h1 {
+    margin: 0 auto;
 }
 
  
@@ -38,6 +41,7 @@
     grid-template-columns: 1fr 2fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 1rem;
+    place-items: flex-end;
 }
 
 .checkout-btn {
@@ -50,11 +54,13 @@
     align-items: center;
     grid-column: 3 / 4;
     grid-row: -2 / -1;
+    cursor: pointer;
 }
 
-.final-price {
+.finalPrice {
     grid-column: 3 / 4;
     grid-row: -3 / -2;
+    place-items: center;
 }
 
 @media screen and (width < 650px) {
