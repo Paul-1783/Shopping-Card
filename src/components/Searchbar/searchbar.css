@@ -10,6 +10,10 @@ img {
     border: 1px solid var(--border)
 }
 
+.searchbar-btn {
+    border: 1px solid var(--border);
+ }
+
 .inputPanel {
     display: flex;
     align-items: center;
