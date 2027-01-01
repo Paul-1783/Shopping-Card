@@ -26,6 +26,11 @@ img {
     font-weight: 700;
     padding: 1rem 0.5rem;
     cursor: pointer;
+    margin: 0 auto;
+}
+
+.inputPanel input {
+    min-width: 20dvw;
 }
 
 .inputPanel input::placeholder {
@@ -38,7 +43,6 @@ img {
         display: none;
     }
 }
-
 
 @media screen and (width < 650px) {
     .searchbar {

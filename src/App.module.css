@@ -2,17 +2,20 @@
   box-sizing: border-box;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   text-align: center;
   margin: 3rem auto;
 }
 
-
 .container-global {
-  /* display: flex;
-  flex-direction: column; */
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
   margin: 0 auto;
   width: 90%;
+  height: 100dvh;
 }
 
 .btn {
@@ -23,6 +26,8 @@ h1, h2, h3 {
   justify-content: center;
   cursor: pointer;
   min-width: 50px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
 }
 
 select {

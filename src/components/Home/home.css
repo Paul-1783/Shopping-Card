@@ -2,24 +2,26 @@ h1, h2 {
     /* margin: 0 auto; */
 }
 
-.home-container {
+.homeContainer {
     width: 100dvw;
     padding: 0 10%;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 4rem;
+    margin: 0 auto;
 }
-
-.home-container p > img {
+ 
+.homeContainer p > img {
     max-width: 300px;
     margin-right: 3rem;
+    border-radius: 15px;
 }
 
-.home-container p {
+.homeContainer p {
     padding: 1rem;
     min-height: 140px;
-    margin: 0 auto ;
+    margin: 2rem auto ;
     background-color: var(--social-bg);
     border-radius: 15px;
     border: 1px solid var(--border);
@@ -28,7 +30,7 @@ h1, h2 {
     align-items: center;
 }
 
-.home-container button {
+.homeContainer button {
     max-width: 50px;
 }
 

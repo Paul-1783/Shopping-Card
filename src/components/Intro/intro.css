@@ -2,4 +2,9 @@
     background-color: var(--social-bg);
     border-radius: 15px;
     border: 1px solid var(--border);
+    margin: 0 auto;
+}
+
+.introComercial p {
+    border: none;
 }

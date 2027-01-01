@@ -1,5 +1,5 @@
 .navbar {
-    width: 90%;
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -7,10 +7,9 @@
     gap: 1rem;
     padding: 4rem 0;
     flex-wrap: wrap;
-    margin: 1rem auto;
+    margin: 0 auto;
     background-color: var(--social-bg);
-    border-radius: 15px;
-    border: 1px solid var(--border)
+    border: 1px solid var(--border);
 }
 
 .navbar h1 {

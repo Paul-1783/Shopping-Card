@@ -7,7 +7,7 @@ import { Testimonial } from '../Testimonial/testimonial.jsx'
 
  export function Home() {
    return(
-    <div className='home-container'>
+    <div className='homeContainer'>
           <Intro/>
           <Slider/>
           <Testimonial/>
