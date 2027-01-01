@@ -14,7 +14,7 @@ export function Navbar({currentOrder}) {
                     <Link className={styles.navBtn} to="/about">ABOUT</Link>
                 </div>
                 <div className={styles.cartSection}>
-                    <img src="./public/assets/shopping-cart.jpg" alt="icon of a shopping cart" id={styles.cartImg} />
+                    <img src="./assets/shopping-cart.jpg" alt="icon of a shopping cart" id={styles.cartImg} />
                     <span>{currentOrder ? 
                         currentOrder.reduce((acc, entry) => acc + entry.amount, 0) : 0}
                     </span>   
