@@ -1,0 +1,191 @@
+.footer {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--social-bg);
+    border: 1px solid var(--border);
+}
+
+.footer h3 {
+    text-align: start;
+    margin:1rem auto;
+}
+
+.footer input, .footer a {
+    border-radius: 5px;
+    box-shadow: 0;
+    color: var(--text);
+}
+
+.footer select {
+    padding: 1rem;
+}
+
+@media screen and (width < 400px) {
+    .footer h3 {
+        text-align: start;
+        margin: 30px auto;
+    }
+}
+
+.footerContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 1rem auto;
+    padding: 0 1rem;
+    flex-grow: 1;
+    gap: 1rem;
+}
+
+.footerContainer>* {
+    margin: 0 auto;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+}
+
+.askSpecialist {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 1rem;
+    margin: 0;
+    border: none;
+}
+
+.askSpecialist>* {
+    border: 1px solid var(--border)
+}
+
+.askSpecialist>*, .orderSpecs, .linkContainer, .credits {
+    background-color: var(--bg);
+    padding: 1rem;
+    border-radius: 15px;
+    margin: 0;
+    width: 100%;
+}
+
+.chatBtn {
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 1rem;
+    cursor: pointer;
+    margin: 0;
+}
+
+.orderSpecs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(10dvw, 20dvw)) 1fr;
+    margin: 0;
+}
+
+.orderSpecs img {
+    margin: 0;
+    background-color: var(--social-bg);
+    border-radius: 50%;
+    padding: 1rem;
+}
+
+@media screen and (width < 600px) {
+    .orderSpecs select {
+        max-width: 100px;
+        max-height: 2.5rem;
+    }
+
+    .askSpecialist {
+        flex-direction: column;
+        width: 100%;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (width > 1300px) {
+    .askSpecialist {
+        display: flex;
+        justify-content: space-between;
+        margin: 0;
+    }
+}
+
+.orderSpecs img {
+    max-width: 55px;
+}
+
+.linkContainer {
+    padding: 1.5rem
+}
+
+.about, .help  {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(10dvw, 20dvw)) 1fr;
+}
+
+.about a,
+.help a {
+    text-decoration: none;
+}
+
+.chatOpt,
+.portfolio,
+.email {
+    display: flex;
+    justify-content: space-between;
+}
+
+.email {
+    width: 100%;
+    gap: 1rem
+}
+
+.email * {
+    margin: 0;
+}
+
+#emailBtn {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    width: unset;
+}
+
+.chatOpt {
+    width: 100%;
+}
+
+.credits {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    max-height: 9dvh;
+    border-radius: 15px;
+}
+
+.creditsDetails {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin-left: auto;
+    gap: 1rem;
+}
+
+.chatOpt * {
+    align-items: flex-start;
+}
+
+.chatOpt img {
+    margin-right: 10%;
+}
+
+.portfolio {
+    width: 100%;
+    margin: 0 auto;
+    gap: 1rem;
+    flex-grow: 1;
+}
+
+@media screen and (width < 800px) {
+    .portfolio {
+        justify-content: center;
+    }
+}

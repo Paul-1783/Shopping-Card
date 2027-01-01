@@ -2,6 +2,15 @@
     width: 100dvw;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.shoppingSection {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .global-grid-view {
@@ -9,14 +18,14 @@
     margin: 0 auto;
     flex-grow: 1;
     display: flex;
-    flex-wrap: wrap; 
+    flex-wrap: wrap;
     gap: 1rem;
 }
 
 .item-container {
-  width: 80%;
-  margin: 0 auto;
-  padding: 10px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 10px;
 }
 
 @media screen and (width < 650px) {
@@ -35,7 +44,8 @@
     gap: 1rem;
 }
 
-.shop-title, .found-products {
+.shop-title,
+.found-products {
     margin: 0;
-    margin-bottom:  0.8rem ;
+    margin-bottom: 0.8rem;
 }

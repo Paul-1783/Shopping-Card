@@ -29,7 +29,7 @@ export function Shop() {
 
  
     return (
-        <>
+        <section className="shoppingSection">
             <Searchbar handleExtensionView={handleExtensionView}  
                 setSearchInput={setSearchInput} searchInput={searchInput} 
                 backpackType={backpackType} setBackpackType={setBackpackType} 
@@ -40,6 +40,6 @@ export function Shop() {
                 <Card key={product.id} rowClass={`local-` + extension} product={{ "id": product.id, "title": product.title, "price": product.price, "image": product.img }} />
             )}
             </div>
-        </>
+        </section>
     )
 }

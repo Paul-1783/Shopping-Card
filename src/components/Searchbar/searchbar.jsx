@@ -14,8 +14,8 @@ export function Searchbar({ handleExtensionView, setSearchInput, searchInput, ba
     
     return (
         <>
-            <div className="search-header" >
-                <div className="input-panel" data-testid="searchbar-container">
+            <div className="searchHeader" >
+                <div className="inputPanel" data-testid="searchbar-container">
                     <button data-testid="creates grid layout" onClick={() => { handleExtensionView(false) }} className="btn searchbar-btn">
                         <img src="/assets/grid.svg" alt="grid layout" />
                     </button>
