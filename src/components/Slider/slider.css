@@ -3,9 +3,9 @@
     max-height: 300px;
  }
 
-button img {
-   max-width: 100%;
-}
+ button img {
+    max-width: 100%;
+ }
 
  .slider {
     display: flex;
@@ -39,6 +39,19 @@ button img {
     display: none;
  }
 
+ .sliderWrapper {
+   width: 100%;
+    background-color: var(--social-bg);
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    padding: 1rem;
+    margin: 6rem auto;
+ }
+
+ .slider {
+   width: 100%;
+ }
+
  @media screen and (width < 800px) {
 
     .img-default {
@@ -64,7 +77,7 @@ button img {
        align-items: center;
        width: 200px;
     }
-    
+
  }
 
  @media(width <=590px) {

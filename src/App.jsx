@@ -1,5 +1,5 @@
 
-import './App.css'
+import './App.module.css'
 import { Route, Routes } from 'react-router'
 import { Home } from  './components/Home/home.jsx'
 import { Navbar } from './components/Navbar/navbar.jsx'
