@@ -1,7 +1,12 @@
 .notFoundSection {
     flex-grow: 1;
+    min-height: 41dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .notFoundSection p {
     text-align: center;
+
 }
